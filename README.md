@@ -4,7 +4,7 @@
 
 
 C PROGRAM:
-'''
+'''c
 #include<stdio.h>
 int main()
 {
