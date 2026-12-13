@@ -4,7 +4,7 @@
 
 
 C PROGRAM:
-'''c
+```c
 #include<stdio.h>
 int main()
 {
@@ -22,4 +22,4 @@ b=result;
 }
 return 0;
 }
-'''
+```
